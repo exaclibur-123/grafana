@@ -29,6 +29,4 @@ deleted files in your `git status`. After a successful run, you should see them 
 
 If resource client is not generated for your resource make sure that it follows the k8s guidelines for structuring the resource definition
 
-- the directory is named after resource version, i.e. `<resource_name>/v<version>` (e.g. service/v0alpha1)
-- the resource directory contains file `types.go` that includes resource definitions
-- the resource definitions are annotated with comment `// +genclient`
+asdasjndajslndlkasldlnsadnjsaljaldnjlslnjad
